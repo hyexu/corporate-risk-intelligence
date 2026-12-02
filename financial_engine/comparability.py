@@ -21,9 +21,47 @@ CUSTOM_EQUIVALENTS = {
     },
 }
 
-# 공시 근거를 검토해 승인한 경우에만 여기에 추가한다.
-# 아직 자동 승인된 재작성 사례는 없음.
-APPROVED_RESTATEMENTS = {}
+
+# 공시 주석 및 금액 대사를 통해 검증된 재표시 사례만 등록한다.
+# Key: (corp_code, financial_year, report_year, account)
+# 금액 단위: 원(KRW)
+
+HYUNDAI_2023_SOURCE = (
+    "https://www.hyundai.com/content/dam/hyundai/"
+    "ww/en/images/company/investor-relations/"
+    "financial-Information/report-en/2023/"
+    "2023-q4-consolidated-audit-report-en.pdf"
+)
+
+APPROVED_RESTATEMENTS = {
+    ("00164742", 2022, 2023, "revenue"): {
+        "original": 142527535000000,
+        "comparative": 142151469000000,
+        "adjustment": -376066000000,
+        "source_url": HYUNDAI_2023_SOURCE,
+        "source_note": "Note 43. Discontinued Operations",
+        "accounting_standard": "K-IFRS 1105 / IFRS 5",
+        "reason": (
+            "HMMR discontinued operations: "
+            "exclusion of 2022 revenue from continuing operations"
+        ),
+        "verified_date": "2026-12-02",
+    },
+    ("00164742", 2022, 2023, "operating_income"): {
+        "original": 9819769000000,
+        "comparative": 9824928000000,
+        "adjustment": 5159000000,
+        "source_url": HYUNDAI_2023_SOURCE,
+        "source_note": "Note 43. Discontinued Operations",
+        "accounting_standard": "K-IFRS 1105 / IFRS 5",
+        "reason": (
+            "HMMR discontinued operations: "
+            "exclusion of 2022 operating loss "
+            "from continuing operations"
+        ),
+        "verified_date": "2026-12-02",
+    },
+}
 
 
 def account_equivalent(
