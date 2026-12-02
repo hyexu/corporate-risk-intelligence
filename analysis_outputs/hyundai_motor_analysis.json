@@ -7,7 +7,7 @@
       2023,
       2024
     ],
-    "generated_at": "2026-11-20T05:17:14.225822+00:00",
+    "generated_at": "2026-12-02T02:27:16.207098+00:00",
     "data_source": "OpenDART",
     "statement_scope": "Consolidated (CFS)",
     "analysis_type": "Rule-based screening"
@@ -568,7 +568,7 @@
         "report_year": 2023,
         "financial_year": 2022,
         "account": "revenue",
-        "status": "REVIEW",
+        "status": "RESTATED_VERIFIED",
         "original": 142527535000000,
         "comparative": 142151469000000,
         "original_id": "ifrs-full_Revenue",
@@ -579,7 +579,7 @@
         "report_year": 2023,
         "financial_year": 2022,
         "account": "operating_income",
-        "status": "REVIEW",
+        "status": "RESTATED_VERIFIED",
         "original": 9819769000000,
         "comparative": 9824928000000,
         "original_id": "dart_OperatingIncomeLoss",
@@ -807,7 +807,7 @@
       }
     ],
     "summary": {
-      "REVIEW": 2,
+      "RESTATED_VERIFIED": 2,
       "PASS_EQUIVALENT": 2,
       "PASS": 18
     }
@@ -840,18 +840,7 @@
         "interpretation": "Net income increased while operating cash flow decreased. Review working capital and noncash adjustments."
       }
     ],
-    "skipped": [
-      {
-        "year": 2023,
-        "signal": "RECEIVABLES_DIVERGENCE",
-        "reason": "Unverified comparative base"
-      },
-      {
-        "year": 2023,
-        "signal": "INVENTORY_DIVERGENCE",
-        "reason": "Unverified comparative base"
-      }
-    ]
+    "skipped": []
   },
   "explanations": [
     {
